@@ -18,6 +18,24 @@ microcontroller boards remotely, with your own debugger.
 Works with GDB, VS Code (Cortex-Debug), CLion and any tool that connects to a
 GDB server. Several boards get 3333, 3334, … in a stable order.
 
+## MyChipServer for VS Code
+
+**[Download mychipserver-vscode.vsix](https://github.com/mychipserver/mychipserver-downloads/raw/main/mychipserver-vscode.vsix)**: version 0.8.4, for VS Code 1.95 or newer (also Cursor and other VS Code-based editors)
+
+Write, build, upload and debug code on a real STM32F401 board you booked on
+mychipserver.com, with the buttons and shortcuts of the Arduino IDE, Keil,
+STM32CubeIDE, CLion or VS Code. Includes a Serial Monitor, the logic analyzer
+and twelve examples (Arduino, HAL or bare-metal).
+
+1. In VS Code open **Extensions**, click **…** at the top, choose
+   **Install from VSIX…** and pick the file. Or from a terminal:
+
+   ```
+   code --install-extension mychipserver-vscode.vsix
+   ```
+
+2. **Get started** opens: sign in, pick your board, pick an example.
+
 ## mcsrack command-line tool
 
 The same connection as a single program, for Linux, macOS, Windows and CI:
